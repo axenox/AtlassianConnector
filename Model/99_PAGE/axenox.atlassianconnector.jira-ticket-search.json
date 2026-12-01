@@ -11,7 +11,7 @@
     "created_by_user_selector": "0x11e8fe1c902c8ebea23ee4b318306b9a",
     "created_on": "2026-08-17 11:27:45",
     "modified_by_user_selector": "0x11e8fe1c902c8ebea23ee4b318306b9a",
-    "modified_on": "2026-11-26 15:45:16",
+    "modified_on": "2026-12-01 16:56:03",
     "contents": {
         "widget_type": "DataTable",
         "object_alias": "axenox.AtlassianConnector.JIRA_ISSUE",
@@ -23,7 +23,16 @@
         ],
         "columns": [
             {
-                "attribute_group_alias": "~ALL"
+                "attribute_alias": "key"
+            },
+            {
+                "attribute_alias": "status"
+            },
+            {
+                "attribute_alias": "summary"
+            },
+            {
+                "attribute_alias": "acceptanceCriteriaMarkdown"
             }
         ],
         "buttons": [
